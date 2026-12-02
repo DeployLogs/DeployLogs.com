@@ -58,16 +58,20 @@
 <h2>Fill it in</h2>
 <ol>
   <li>The owner puts a number of hours in <strong>Owner estimate (hrs)</strong>. 1.5 is an hour and a half.</li>
-  <li>After each practice run, put the time it took in <strong>Practice run 1 (hrs)</strong>, then 2, then 3.</li>
+  <li>After a practice run, put the time it took in <strong>Practice time (hrs)</strong>. Write over it after the next run.</li>
   <li>If production has more data than the practice environment, set <strong>Data size factor</strong>. A practice run on 100,000 records before a 250,000-record migration is 2.5. Blank means 1.</li>
 </ol>
 <h2>How plan hours are worked out</h2>
-<p><strong>Plan hours</strong> = the longest practice run × the data size factor. With no practice run, it is the owner's estimate.</p>
+<p><strong>Plan hours</strong> = the practice time × the data size factor. With no practice time, it is the owner's estimate.</p>
 <h2>The practice run</h2>
-<p>The practice run, or UAT run, is the rehearsal. Run every step in order, as on the night, and write down how long each one took. Some systems have no test environment, or a weak one; note that in the step's <strong>How to do it</strong>.</p>
-<p>Practice the rollback too. Tick <strong>Rollback practiced</strong> once it has been run, or walked through with the whole team.</p>
+<p>The practice run, or UAT run, is the rehearsal. Run every step in order, as on the night, and write down how long each one took.</p>
+<p>Practice the rollback too. Put its time in <strong>Practice time</strong> on the Rollback tab once it has been run, or walked through with the whole team.</p>
+<h2>Where each step has run</h2>
+<p>On Overview, list the environments your steps run in before production, such as QA, UAT or Integration, and tick <strong>Must pass?</strong> for the ones a step must pass. Each name becomes a column on every stage tab and the Runlist. Blank ones are hidden.</p>
+<p>For each step, choose Passed, Failed, Not run, or <strong>No such environment</strong> when that system has no copy there. Put anything seen along the way in <strong>Run notes</strong>.</p>
+<p><strong>Earned its line?</strong> reads <span class="chip good">Yes</span> once the step has passed every Must pass environment. Until then it reads <span class="chip bad">Not yet</span>, with the environments still to pass.</p>
 <h2>Where it shows</h2>
-<p>Overview shows "Plan hours backed by a practice run", the count of owner's guesses and of missing estimates. Teams shows each team's share of practiced hours and whether it is <span class="chip good">Ready</span>.</p>
+<p>Overview shows "Plan hours backed by a practice run", the count of owner's guesses and of missing estimates, and the steps that have not earned their line. Teams shows each team's share of practiced hours and whether it is <span class="chip good">Ready</span>.</p>
 
     <nav class="guide-nav" aria-label="Guides"><p><a href="plan-a-deploy.html">Previous: Plan a deploy</a></p><p><a href="order-and-handoffs.html">Next: Order, waits and handoffs</a></p></nav>
   </article>
