@@ -69,7 +69,9 @@
 <h2>Where each step has run</h2>
 <p>On Overview, list the environments your steps run in before production, such as QA, UAT or Integration, and tick <strong>Must pass?</strong> for the ones a step must pass. Each name becomes a column on every stage tab and the Runlist. Blank ones are hidden.</p>
 <p>For each step, choose Passed, Failed, Not run, or <strong>No such environment</strong> when that system has no copy there. Put anything seen along the way in <strong>Run notes</strong>.</p>
-<p><strong>Earned its line?</strong> reads <span class="chip good">Yes</span> once the step has passed every Must pass environment. Until then it reads <span class="chip bad">Not yet</span>, with the environments still to pass.</p>
+<h2>Peer review</h2>
+<p>Before a step heads for production, someone other than its owner checks the step, its rollback and its smoke test. They put their name in <strong>Reviewed by</strong> and choose Approved or Changes needed in <strong>Review</strong>.</p>
+<p><strong>Earned its line?</strong> reads <span class="chip good">Yes</span> once the step has passed every Must pass environment and its review is Approved. Until then it reads <span class="chip bad">Not yet</span>, with what is left. If the owner or backup owner approved their own step, it still counts, but reads <span class="chip warn">Yes, but its owner reviewed it</span>.</p>
 <h2>Where it shows</h2>
 <p>Overview shows "Plan hours backed by a practice run", the count of owner's guesses and of missing estimates, and the steps that have not earned their line. Teams shows each team's share of practiced hours and whether it is <span class="chip good">Ready</span>.</p>
 
